@@ -1,0 +1,20 @@
+# Local account data and logs
+backups/
+*.log
+SAM
+SYSTEM
+SECURITY
+.env
+.env.*
+*.pem
+*.key
+
+# Generated files and downloaded dependencies
+.DS_Store
+__pycache__/
+*.pyc
+*.app/
+*.iso
+assets/hive_setup
+assets/*.dylib
+assets/ntfsprogs/
